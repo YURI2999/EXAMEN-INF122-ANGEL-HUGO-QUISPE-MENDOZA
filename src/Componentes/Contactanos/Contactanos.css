@@ -1,0 +1,37 @@
+.cont-direccion {
+  display: flex;
+  align-items: baseline;
+}
+
+.container-cont {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  margin: 40px;
+}
+
+.cont-detalle {
+  margin: 15px;
+}
+
+.cont-titulo {
+  font-family: "Open Sans", sans-serif;
+  font-weight: bold;
+  font-size: 32px;
+  border-bottom: 0.5px solid #000;
+  width: 100%;
+}
+
+.detalle-titulo {
+  font-family: "Open Sans", sans-serif;
+  font-weight: bold;
+  font-size: 22px;
+  border-bottom: 1px solid #000;
+  width: 220px;
+}
+
+.p-email {
+  font-size: 18px;
+  font-weight: bold;
+}

@@ -1,0 +1,8 @@
+.formato1 {
+  transition: all 0.4s ease-in-out;
+}
+
+.fondoEscaners {
+  background-color: rgb(12, 3, 110);
+  min-height: 70vh;
+}

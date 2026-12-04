@@ -1,0 +1,22 @@
+.footer {
+  background-color: rgb(7, 7, 148);
+  color: var(--bs-white);
+  margin-top: auto;
+}
+.footer-direccion {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+.footer-enlace {
+  padding-left: 5px;
+  color: var(--bs-white);
+  text-decoration: none;
+  text-align: center;
+}
+.footer-enlace:hover {
+  color: var(--bs-gray-500);
+}
+.f1 {
+  background-color: rgb(12, 3, 110);
+}
